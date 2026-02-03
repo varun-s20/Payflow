@@ -143,13 +143,12 @@ npm run preview
 
 ## 🤖 AI Tool Used
 
-This project was built with the assistance of **Google Gemini (Antigravity)**, an advanced AI coding assistant. The AI helped with:
+This project was built with the assistance of **Claude Sonnet 4.5 and Google Gemini (Antigravity)**, an advanced AI coding assistant. The AI helped with:
 
 - Project architecture design
 - Component implementation with SolidJS best practices
 - Luhn algorithm implementation for card validation
 - TypeScript type safety
-- Modern UI design with Tailwind CSS
 - Comprehensive documentation
 
 ## 📂 Project Structure
@@ -190,11 +189,3 @@ npm run preview      # Preview production build
 - **Smooth animations** - Bouncing checkmark, hover effects
 - **Responsive design** - Works on mobile, tablet, and desktop
 - **Accessibility** - Proper labels, focus states, and semantic HTML
-
-## 📄 License
-
-This is an educational project created for assignment purposes.
-
----
-
-**Built with ❤️ using Astro + SolidJS + TypeScript + Tailwind CSS**
